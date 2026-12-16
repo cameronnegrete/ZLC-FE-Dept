@@ -20,6 +20,7 @@
 # Alias File Clean-up - validated links, removed VRC cmds, quickreference (old website) - 10APR2026 arh
 # AIRAC 2605 updates - QWENN7, TAYTR4, add NICQE1 - 28apr2026 arh
 # AIRAC 2611 updates - SLC STAR rev updates - 21OCT2026 arh
+# AORAC 2613 updates - BZN, WMC SID, 15DEC2026 arh
 
 # ALIAS FILE TABLE OF CONTENTS:
 #    SPECIAL EVENT
@@ -4040,23 +4041,23 @@
 .TCRAFTBZNBOBKT Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure frequency $freq($1), squawk $squawk . 
 .TCRAFTBZNBOBKTU Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure OFFLINE, squawk $squawk . 
 
-;BZN BGSKY 2 
+;BZN BGSKY 3 
 .BZNBGSKY .FD BZN_BGSKY 
-.BZNBGSKYDEL .MSG ZLC_ISR ***BGSKY 2 ::: RNAV-PilotNav ::: RWY 12 ::: DBS_UPLOW_HIA ::: CVS ::: CRZ-10min(Listed) ::: DEP FREQ 118.975 
-.BZNBGSKYGND .MSG ZLC_ISR ***BGSKY 2 ::: RWY 12 :::  
-.BZNBGSKYTWR .MSG ZLC_ISR ***BGSKY 2 ::: RNAV-PilotNav ::: (RH w/ turn SE) ::: DEP FREQ 118.975 
-.BZNBGSKYDEP .MSG ZLC_ISR ***BGSKY 2 ::: RNAV-PilotNav ::: CVS ::: CRZ-10min(Listed) ::: TopAlt Published :::
-.BZNBGSKYCTR .MSG ZLC_ISR ***BGSKY 2 ::: CRZ-10min(Listed) ::: TopAlt Published :::
+.BZNBGSKYDEL .MSG ZLC_ISR ***BGSKY 3 ::: RNAV-PilotNav ::: RWY 12 ::: DBS_UPLOW_HIA ::: CVS ::: CRZ-10min(Listed) ::: DEP FREQ 118.975 
+.BZNBGSKYGND .MSG ZLC_ISR ***BGSKY 3 ::: RWY 12 :::  
+.BZNBGSKYTWR .MSG ZLC_ISR ***BGSKY 3 ::: RNAV-PilotNav ::: (RH w/ turn SE) ::: DEP FREQ 118.975 
+.BZNBGSKYDEP .MSG ZLC_ISR ***BGSKY 3 ::: RNAV-PilotNav ::: CVS ::: CRZ-10min(Listed) ::: TopAlt Published :::
+.BZNBGSKYCTR .MSG ZLC_ISR ***BGSKY 3 ::: CRZ-10min(Listed) ::: TopAlt Published :::
 .TCRAFTBZNBGSKY Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure frequency $freq($1), squawk $squawk . 
 .TCRAFTBZNBGSKYU Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure OFFLINE, squawk $squawk . 
 
-;BZN MEADO 2 
+;BZN MEADO 3 
 .BZNMEADO .FD BZN_MEADO
-.BZNMEADODEL .MSG ZLC_ISR ***MEADO 2 ::: RNAV-PilotNav ::: RWY 30 ::: CREKK_DBS_TOOLS_UPLOW_HIA ::: CVS ::: CRZ-10min(Listed) ::: DEP FREQ 118.975
-.BZNMEADOGND .MSG ZLC_ISR ***MEADO 2 ::: RWY 30 :::  
-.BZNMEADOTWR .MSG ZLC_ISR ***MEADO 2 ::: RNAV-PilotNav ::: (RH w/ turn SW then W or S, NE and then SE or E) ::: DEP FREQ 118.975 
-.BZNMEADODEP .MSG ZLC_ISR ***MEADO 2 ::: RNAV-PilotNav ::: CVS ::: CRZ-10min(Listed) ::: TopAlt Published :::  
-.BZNMEADOCTR .MSG ZLC_ISR ***MEADO 2 ::: CRZ-10min(Listed) ::: TopAlt Published ::: 
+.BZNMEADODEL .MSG ZLC_ISR ***MEADO 3 ::: RNAV-PilotNav ::: RWY 30 ::: CREKK_DBS_TOOLS_UPLOW_HIA ::: CVS ::: CRZ-10min(Listed) ::: DEP FREQ 118.975
+.BZNMEADOGND .MSG ZLC_ISR ***MEADO 3 ::: RWY 30 :::  
+.BZNMEADOTWR .MSG ZLC_ISR ***MEADO 3 ::: RNAV-PilotNav ::: (RH w/ turn SW then W or S, NE and then SE or E) ::: DEP FREQ 118.975 
+.BZNMEADODEP .MSG ZLC_ISR ***MEADO 3 ::: RNAV-PilotNav ::: CVS ::: CRZ-10min(Listed) ::: TopAlt Published :::  
+.BZNMEADOCTR .MSG ZLC_ISR ***MEADO 3 ::: CRZ-10min(Listed) ::: TopAlt Published ::: 
 .TCRAFTBZNMEADO Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure frequency $freq($1), squawk $squawk . 
 .TCRAFTBZNMEADOU Cleared to $arr.  $route. Climb Via SID. Expect $cruise 10min after departure. Departure OFFLINE, squawk $squawk . 
 
@@ -5189,13 +5190,13 @@
 ; WMC AIRPORT   240717 - .FF cmds removed
  ------------- 
 
-; WMC INA
-.WMCINADEL .MSG ZLC_ISR *** INA 1 ::: ODP ::: RWY 2, 14, 20, 32 :::  ::: Maint 11K ::: CRZ-5min(Not-Listed) ::: DEP FREQ 132.25 ::: VCOA Avail. Upon Pilot Request
-.WMCINAGND .MSG ZLC_ISR *** INA 1 ::: RWY 2, 14, 20, 32 ::: Airport is not provided Ground Control Services 
-.WMCINATWR .MSG ZLC_ISR *** INA 1 ::: ODP ::: Airport is not provided Local (TWR) Control Services ::: DEP FREQ 132.25 
-.WMCINADEP .MSG ZLC_ISR *** INA 1 ::: ODP ::: Maint 11K issued by DEL ::: CRZ-5min(Not-Listed) ::: TopAlt Not Published :::  
-.WMCINACTR .MSG ZLC_ISR *** INA 1 ::: CRZ-5min(Not-Listed) ::: TopAlt Not Published 
-.TCRAFTWMCINA Cleared to $arr. Depart via the INA1 Obstacle Departure Procedure. $route. Maintain 11K. Expect $cruise 5min after departure. Departure frequency $freq($1), squawk $squawk.  Hold For Release 
+; WMC FESKO
+.WMCFESKODEL .MSG ZLC_ISR *** FESKO 2 ::: ODP ::: RWY 2, 14, 20, 32 :::  ::: Maint 11K ::: CRZ-5min(Not-Listed) ::: DEP FREQ 132.25 ::: VCOA Avail. Upon Pilot Request
+.WMCFESKOGND .MSG ZLC_ISR *** FESKO 2 ::: RWY 2, 14, 20, 32 ::: Airport is not provided Ground Control Services 
+.WMCFESKOTWR .MSG ZLC_ISR *** FESKO 2 ::: ODP ::: Airport is not provided Local (TWR) Control Services ::: DEP FREQ 132.25 
+.WMCFESKODEP .MSG ZLC_ISR *** FESKO 2 ::: ODP ::: Maint 11K issued by DEL ::: CRZ-5min(Not-Listed) ::: TopAlt Not Published :::  
+.WMCFESKOCTR .MSG ZLC_ISR *** FESKO 2 ::: CRZ-5min(Not-Listed) ::: TopAlt Not Published 
+.TCRAFTWMCFESKO Cleared to $arr. Depart via the FESKO 2 Obstacle Departure Procedure. $route. Maintain 11K. Expect $cruise 5min after departure. Departure frequency $freq($1), squawk $squawk.  Hold For Release 
 
 
  ------------- 
